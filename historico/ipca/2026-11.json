@@ -1,0 +1,51 @@
+{
+  "grupos": [
+    {
+      "nome": "Alimentação e bebidas",
+      "peso_mensal": 21.7017,
+      "variacao_mensal": 1.7
+    },
+    {
+      "nome": "Habitação",
+      "peso_mensal": 15.3857,
+      "variacao_mensal": 0.31
+    },
+    {
+      "nome": "Artigos de residência",
+      "peso_mensal": 3.4754,
+      "variacao_mensal": -0.61
+    },
+    {
+      "nome": "Vestuário",
+      "peso_mensal": 4.6231,
+      "variacao_mensal": -0.09
+    },
+    {
+      "nome": "Transportes",
+      "peso_mensal": 20.0293,
+      "variacao_mensal": -0.37
+    },
+    {
+      "nome": "Saúde e cuidados pessoais",
+      "peso_mensal": 13.7292,
+      "variacao_mensal": -0.31
+    },
+    {
+      "nome": "Despesas pessoais",
+      "peso_mensal": 10.3714,
+      "variacao_mensal": 0.63
+    },
+    {
+      "nome": "Educação",
+      "peso_mensal": 6.1557,
+      "variacao_mensal": 0.0
+    },
+    {
+      "nome": "Comunicação",
+      "peso_mensal": 4.5285,
+      "variacao_mensal": 0.53
+    }
+  ],
+  "mes_referencia": "2026-11",
+  "variacao_mensal": 0.36
+}
